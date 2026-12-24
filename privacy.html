@@ -39,18 +39,19 @@ footer a { color: var(--muted); }
 <a href="privacy-ar.html" hreflang="ar">العربية</a></div></header>
 <main>
 <h1>Sijil Privacy Policy</h1>
-<p>Last updated: 22 December 2026</p>
+<p>Last updated: 24 December 2026</p>
 <p>Sijil is a point-of-sale and bookkeeping app for shops. It is published by
 Khattab ("we", "us"). This policy explains what information the app
 handles, where it goes, and the choices you have.</p>
 <p>The short version: <strong>your shop's records stay on your phone unless you turn on
 Sijil Cloud</strong>, and then they are encrypted on your phone before they leave it.
 We do not read your sales, products or customers, and the app contains no
-advertising. Information reaches our servers in only three cases: your shop's
+third-party advertising. Information reaches us or our service providers in only four cases: your shop's
 verification before subscribing (the owner's ID and the shop's licence,
 section 3), Sijil Cloud backups and sync if you choose to use them (section 2),
-and technical reports when the app crashes, which hold none of your shop's
-records (section 5).</p>
+technical reports when the app crashes, which hold none of your shop's
+records (section 5), and a random number for this installation of the app, so
+that our notifications reach you (section 5).</p>
 <h2>1. Information stored on your phone</h2>
 <p>Everything you enter into Sijil is stored only on the phone you enter it on:
 products and prices, stock, sales and receipts, returns, customers and what
@@ -66,7 +67,7 @@ Cloud (section 2) and shop verification (section 3). If you uninstall the app
 or clear its data, it is deleted from the phone, unless you have made a
 backup.</p>
 <h2>2. When information leaves your phone</h2>
-<p>Apart from crash reports (section 5), information leaves your phone only when
+<p>Apart from crash reports and the notification number (section 5), information leaves your phone only when
 you choose one of the following:</p>
 <ul>
 <li><strong>Backups.</strong> When you make a backup, the app writes a file containing your
@@ -151,8 +152,10 @@ you choose one of the following:</p>
   stored or sent anywhere.</li>
 <li><strong>Bluetooth (nearby devices):</strong> to connect to a receipt printer already
   paired with the phone. The app does not ask for or use your location.</li>
+<li><strong>Notifications:</strong> to receive our messages about Sijil, such as updates, app
+  news and offers. They are optional, and the whole app works without them.</li>
 <li><strong>Internet:</strong> for multi-till sync, Sijil Cloud, shop verification, crash
-  reports and Google Play subscriptions.</li>
+  reports, notifications and Google Play subscriptions.</li>
 </ul>
 <h2>5. Information collected by others</h2>
 <ul>
@@ -168,6 +171,14 @@ you choose one of the following:</p>
   sales, products, customers, amounts or documents. Google keeps these reports
   for 90 days and then begins deleting them. They are sent over an encrypted
   connection and used only to fix the app.</li>
+<li><strong>Notifications.</strong> We send our messages through Firebase Cloud Messaging, a
+  Google service. So that a message can reach your phone, Google keeps a random
+  number for this installation of the app, which does not identify you, with the
+  app's version and the phone's language. We send the same message to everyone
+  who has the app, or to a group of them by version or language, and do not know
+  who they are. Nothing from your shop's records is sent. Google keeps this
+  number until we ask for it to be deleted, and then removes it within 180 days.
+  You can stop notifications from showing in the app's or the phone's settings.</li>
 <li>Supabase stores the encrypted Sijil Cloud backups, synced records and
   verification documents on our behalf, under its own security and privacy
   terms. It holds their contents only in encrypted form and cannot read them.</li>
@@ -197,6 +208,7 @@ knowingly collect information from children.</p>
   your books can always be explained; mistakes are corrected with a new entry
   rather than deleted. You can remove all data by clearing the app's data or
   uninstalling it.</li>
+<li>You can stop Sijil's notifications at any time in Settings.</li>
 <li>You can choose not to use sync, voice, WhatsApp, backups or Sijil Cloud.</li>
 <li>To ask about the activation-code records we keep about your shop code, or to
   have them deleted once you no longer use your codes, contact us.</li>
