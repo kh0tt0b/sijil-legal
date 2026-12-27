@@ -39,7 +39,7 @@ footer a { color: var(--muted); }
 <a href="privacy-ar.html" hreflang="ar">العربية</a></div></header>
 <main>
 <h1>Sijil Privacy Policy</h1>
-<p>Last updated: 24 December 2026</p>
+<p>Last updated: 27 December 2026</p>
 <p>Sijil is a point-of-sale and bookkeeping app for shops. It is published by
 Khattab ("we", "us"). This policy explains what information the app
 handles, where it goes, and the choices you have.</p>
@@ -72,7 +72,9 @@ you choose one of the following:</p>
 <ul>
 <li><strong>Backups.</strong> When you make a backup, the app writes a file containing your
   shop's records and lets you save or share it wherever you choose. The file is
-  not encrypted. Keep it somewhere safe; anyone who has the file can read it.
+  encrypted (AES-256) with a password you choose. We do not have that password
+  and cannot open the file or recover it if you forget the password. Files made
+  with version 6 or earlier are not encrypted: anyone who has one can read it.
   If you keep documents in the app, the file includes their photos unless you
   turn that off on the backup screen.</li>
 <li><strong>Multi-till sync on your own network</strong> (multi-till plan only). If you
