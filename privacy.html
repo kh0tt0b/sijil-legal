@@ -39,7 +39,7 @@ footer a { color: var(--muted); }
 <a href="privacy-ar.html" hreflang="ar">العربية</a></div></header>
 <main>
 <h1>Sijil Privacy Policy</h1>
-<p>Last updated: 27 December 2026</p>
+<p>Last updated: 29 December 2026</p>
 <p>Sijil is a point-of-sale and bookkeeping app for shops. It is published by
 Khattab ("we", "us"). This policy explains what information the app
 handles, where it goes, and the choices you have.</p>
@@ -50,8 +50,9 @@ third-party advertising. Information reaches us or our service providers in only
 verification before subscribing (the owner's ID and the shop's licence,
 section 3), Sijil Cloud backups and sync if you choose to use them (section 2),
 technical reports when the app crashes, which hold none of your shop's
-records (section 5), and a random number for this installation of the app, so
-that our notifications reach you (section 5).</p>
+records (section 5), and a random number for this installation of the app with
+a scrambled form of your shop code, so that our notifications reach you
+(section 5).</p>
 <h2>1. Information stored on your phone</h2>
 <p>Everything you enter into Sijil is stored only on the phone you enter it on:
 products and prices, stock, sales and receipts, returns, customers and what
@@ -179,9 +180,10 @@ you choose one of the following:</p>
 <li><strong>Notifications.</strong> We send our messages through Firebase Cloud Messaging, a
   Google service. So that a message can reach your phone, Google keeps a random
   number for this installation of the app, which does not identify you, with the
-  app's version and the phone's language. We send the same message to everyone
-  who has the app, or to a group of them by version or language, and do not know
-  who they are. Nothing from your shop's records is sent. Google keeps this
+  app's version, the phone's language, and a scrambled form of your shop code. We
+  send a message to everyone who has the app, to a group of them by version or
+  language, or to one shop by its shop code, for example when its subscription
+  is about to end. Nothing from your shop's records is sent. Google keeps this
   number until we ask for it to be deleted, and then removes it within 180 days.
   You can stop notifications from showing in the app's or the phone's settings.</li>
 <li>Supabase stores the encrypted Sijil Cloud backups, synced records and
